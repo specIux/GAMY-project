@@ -1,4 +1,20 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
- corregir (ver archivo de ejemplo)
+
+# --- VS CODE (Configuraciones de entorno) ---
+.vscode/
+
+# --- WINDOWS (Basura del sistema) ---
+Thumbs.db
+desktop.ini
+
+# --- EXCLUSIONES CRÍTICAS LPR ---
+# No subir archivos ejecutables ni pesados
+*.exe
+*.msi
+*.bin
+*.pdf_preview
+
+# --- CARPETAS DE DATOS TEMPORALES ---
+/backend/__pycache__/
