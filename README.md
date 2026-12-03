@@ -179,17 +179,12 @@ Sigue estos pasos para ejecutar el juego en tu máquina local desde el código f
 
 ## Controles 
 
-| Acción | Teclado |
-| :------ | :------ | :------ |
-| **Moverse a la Izquierda** | <kbd>A</kbd> / <kbd>◄</kbd> |
-| **Moverse a la Derecha** | <kbd>D</kbd> / <kbd>►</kbd> |
-| **Saltar** | <kbd>Espacio</kbd> / <kbd>W</kbd> / <kbd>▲</kbd> |
-| **Pausar / Menú** | <kbd>Esc</kbd> |
-
 | Accion | Teclado | 
 |:---------|:---------|
 | **Moverse a la Izquierda**   |  <kbd>A</kbd> / <kbd>◄</kbd>      | 
-| Calidad  | Alta     |   
+| **Moverse a la Derecha** | <kbd>D</kbd> / <kbd>►</kbd>     | 
+| **Saltar** | <kbd>Espacio</kbd> / <kbd>W</kbd> / <kbd>▲</kbd> |
+| **Pausar / Menú** | <kbd>Esc</kbd> |
 
 
 
