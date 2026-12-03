@@ -109,8 +109,8 @@ GAMY-project
 │  ├─ InformeEEST1_LPR2026_PIA_GAMY_Multiplataformero_v.1.1.0.pdf
 |  └─ carpetadecampovirtual_GAMY_LPR_v.1.0.0.pdf
 │  ├─ manuales
-│      └─  manual_programador_v.2.0.0
-|      └─  manual_usuario_v.2.0.0
+│      └─  manual_programador_v.2.0.0.pdf
+|      └─  manual_usuario_v.2.0.0.pdf
 ├─ LICENSE
 ├─ README.md
 ├─ CHANGELOG.md
