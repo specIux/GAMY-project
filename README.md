@@ -181,10 +181,10 @@ Sigue estos pasos para ejecutar el juego en tu máquina local desde el código f
 
 | Acción | Teclado | Mando (Gamepad) |
 | :--- | :---: | :---: |
-| **Moverse a la Izquierda** | <kbd>A</kbd> / <kbd>◄</kbd> | D-Pad Izquierda / Stick Izq. |
-| **Moverse a la Derecha** | <kbd>D</kbd> / <kbd>►</kbd> | D-Pad Derecha / Stick Izq. |
-| **Saltar** | <kbd>Espacio</kbd> / <kbd>W</kbd> / <kbd>▲</kbd> | Botón <kbd>A</kbd> / <kbd>✖</kbd> |
-| **Pausar / Menú** | <kbd>Esc</kbd> | Botón <kbd>Start</kbd> |
+| **Moverse a la Izquierda** | <kbd>A</kbd> / <kbd>◄</kbd> 
+| **Moverse a la Derecha** | <kbd>D</kbd> / <kbd>►</kbd> 
+| **Saltar** | <kbd>Espacio</kbd> / <kbd>W</kbd> / <kbd>▲</kbd> 
+| **Pausar / Menú** | <kbd>Esc</kbd> 
 
 
 ## Contribuidores
