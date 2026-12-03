@@ -106,14 +106,11 @@ GAMY-project
 │     └─ tile_sets
 │        └─ mazmorra.tres
 ├─ docs
-│  ├─ Informe GAMY - v.0.2.0 BORRADOR.pdf
-│  └─ INFORME-APA.md
+│  ├─ InformeEEST1_LPR2026_PIA_GAMY_Multiplataformero_v.1.1.0.pdf
+|  └─ carpetadecampovirtual_GAMY_LPR_v.1.0.0.pdf
 │  ├─ manuales
 │      └─  manual_programador_v.2.0.
 |      └─  manual_usuario_v.2.0.0
-|  ├─ carpeta_campo
-|       └─ carpeta_grupal
-|       └─ carpeta_de_campo_virtual_v.1.0.0.pdf
 ├─ LICENSE
 ├─ README.md
 ├─ CHANGELOG.md
