@@ -186,6 +186,12 @@ Sigue estos pasos para ejecutar el juego en tu máquina local desde el código f
 | **Saltar** | <kbd>Espacio</kbd> / <kbd>W</kbd> / <kbd>▲</kbd> |
 | **Pausar / Menú** | <kbd>Esc</kbd> |
 
+| Criterio | Opción A | Opción B |
+|:---------|:---------|:---------|
+| Precio   | $10      | $20      |
+| Calidad  | Alta     | Baja     |   
+
+
 
 ## Contribuidores
 
